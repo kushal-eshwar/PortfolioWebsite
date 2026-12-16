@@ -110,7 +110,7 @@ export function HomeSection() {
           {/* <div className="lg:col-span-2 bg-card border border-border rounded-lg p-6 hover:border-primary/50 transition-colors"> */}
             {/* <h2 className="text-xl font-semibold text-foreground mb-4">About Me</h2> */}
             <p className="text-muted-foreground text-xl leading-relaxed pt-8">
-          AI/ML Engineer focused on building production systems across Agentic AI, LLMs, NLP, RAG, Computer Vision, multimodal AI, and ML infrastructure. I take systems from prototypes through evaluation, enterprise integration, deployment, monitoring, and production-scale operation.
+          AI/ML Engineer focused on building systems across Agentic AI, LLMs, NLP, RAG, Computer Vision, multimodal AI, and ML infrastructure. I take systems from prototypes through evaluation, enterprise integration, deployment, monitoring, and production-scale operation.
             </p>
             {/* <p className="text-muted-foreground leading-relaxed">
               My journey in tech has taken me from building high-throughput data pipelines to architecting LLM-powered 

@@ -11,7 +11,7 @@ export function AboutSection() {
         {/* Main About Card */}
         <div className="lg:col-span-2 bg-card border border-border rounded-lg p-6 hover:border-primary/50 transition-colors">
           <p className="text-muted-foreground text-lg leading-relaxed mb-4">
-          I'm an AI/ML Engineer focused on building production systems across Agentic AI, LLMs, NLP, RAG, Computer Vision, multimodal AI, and ML infrastructure.
+          I'm an AI/ML Engineer focused on building systems across Agentic AI, LLMs, NLP, RAG, Computer Vision, multimodal AI, and ML infrastructure.
           </p>
           <p className="text-muted-foreground text-lg leading-relaxed mb-4">
           I enjoy taking AI systems from early ideas and prototypes through model development, evaluation, enterprise integration, deployment, monitoring, and production-scale operation.
