@@ -15,7 +15,7 @@ export function Footer() {
               <span className="text-xl font-semibold tracking-wide text-foreground">KUSHAL</span>
             </div>
             <p className="text-xm text-muted-foreground max-w-md leading-relaxed">
-             Software Engineer focused on AI, building scalable LLM-powered systems and production-grade applications to solve real-world problems.
+             AI/ML Engineer focused on Agentic AI, LLM systems, RAG, Computer Vision, and scalable ML infrastructure.
             </p>
             <p className="text-xm text-muted-foreground mt-2">
               United States • kushalgudibandi@gmail.com • +1 850-980-1485

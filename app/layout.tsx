@@ -1,17 +1,11 @@
 import type React from "react"
 import type { Metadata } from "next"
-import { Geist, Geist_Mono, Bebas_Neue } from "next/font/google"
 import { Analytics } from "@vercel/analytics/next"
 import "./globals.css"
-
-const _geist = Geist({ subsets: ["latin"] })
-const _geistMono = Geist_Mono({ subsets: ["latin"] })
-const _bebasNeue = Bebas_Neue({ weight: "400", subsets: ["latin"] })
-
 export const metadata: Metadata = {
-  title: "Kushal Gudibandi | ML Engineer & Data Scientist",
+  title: "Kushal Gudibandi | AI/ML Engineer",
   description:
-    "Portfolio of Kushal Eshwar Reddy Gudibandi - ML Engineer, Data Scientist specializing in LLMs, AI/ML, and NLP",
+    "Portfolio of Kushal Eshwar Reddy Gudibandi - AI/ML Engineer specializing in Agentic AI, LLMs, RAG, Computer Vision, and ML infrastructure",
   generator: "v0.app",
   icons: {
     icon: [

@@ -6,16 +6,16 @@ import { ChevronLeft, ChevronRight } from "lucide-react"
 const techCategories = [
   {
     id: 1,
-    title: "Applied AI & Generative Intelligence",
+    title: "Agentic AI & Generative Intelligence",
     icon: "🧠",
-    skills: ["OpenAI", "Hugging Face", "LangChain"],
+    skills: ["OpenAI", "Hugging Face", "LangGraph", "MCP"],
     focus: [
-      "Applied Generative AI",
-      "NLP",
-      "Prompt Engineering",
-      "Text Summarization",
-      "Semantic Search",
-      "Embedding-based Retrieval",
+      "AI Agents",
+      "LLMs",
+      "RAG",
+      "Tool Calling",
+      "Embeddings",
+      "Semantic Retrieval",
     ],
   },
   {

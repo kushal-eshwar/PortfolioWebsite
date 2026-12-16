@@ -10,7 +10,7 @@ export default function Contact() {
         </h1>
 
         <p className="text-gray-400 mb-10">
-          Feel free to reach out for opportunities or collaborations.
+          Interested in conversations around Agentic AI, LLM systems, RAG, AI agents, Computer Vision, multimodal AI, ML infrastructure, or production AI engineering.
         </p>
 
         <div className="space-y-8">

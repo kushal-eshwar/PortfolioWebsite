@@ -27,7 +27,6 @@
 //               <h1 className="text-3xl font-bold tracking-tight sm:text-4xl md:text-5xl lg:text-6xl text-foreground">Kushal Eshwar Reddy<br /><span className="text-primary">Gudibandi</span></h1>
 //             </div>
 //           </div>
-//           <p className="mb-2 text-xl text-muted-foreground">Software Engineer | AI Systems | Cloud Infrastructure</p>
 //           <p className="mb-8 max-w-2xl text-base leading-relaxed text-muted-foreground">Experience across software engineering, LLMs, Python, AI, machine learning, and data science, with a focus on building scalable systems and solving real-world problems using data-driven and intelligent approaches.</p>
 //           <div className="flex flex-wrap gap-4">
 //             <Button size="lg" className="gap-2 bg-primary hover:bg-primary/90 text-primary-foreground" asChild>
@@ -97,14 +96,13 @@ export function HeroSection() {
 
           {/* Subtitle */}
           <p className="mb-2 text-xl text-gray-300">
-            Software Engineer | AI Systems | Cloud Infrastructure
+            AI/ML Engineer | Agentic AI | LLM Systems | Computer Vision
           </p>
 
           {/* Description */}
           <p className="mb-8 max-w-2xl text-base leading-relaxed text-gray-400">
-            Experience across software engineering, LLMs, Python, AI, machine learning, and data science, 
-            with a focus on building scalable systems and solving real-world problems using data-driven 
-            and intelligent approaches.
+            Building production AI systems across Agentic AI, LLMs, RAG, Computer Vision,
+            multimodal AI, ML infrastructure, and MLOps.
           </p>
 
           {/* Button */}

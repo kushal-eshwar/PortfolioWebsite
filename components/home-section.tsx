@@ -38,32 +38,28 @@ export function HomeSection() {
             </div>
 
             <p className="mt-4 text-muted-foreground text-lg text-center w-full">
-              AI/ML | GenAI | Python
+              Agentic AI • LLMs • RAG • Computer Vision
             </p>
             {/* <div className="absolute -bottom-2 -right-2 h-8 w-8 rounded-full bg-green-500 border-4 border-background" /> */}
           </div>
 
           {/* Name and Title */}
           <div className="text-center lg:text-left flex-1">
-            <p className="mb-2 text-sm font-medium tracking-widest text-primary uppercase">Welcome to my World</p>
+            <p className="mb-2 text-sm font-medium tracking-widest text-primary uppercase">AI/ML Engineer @ Apple</p>
             <h1 className="text-3xl font-bold tracking-tight sm:text-4xl md:text-5xl lg:text-6xl text-foreground mb-4">
               Kushal Eshwar Reddy
               <br />
               <span className="text-primary">Gudibandi</span>
             </h1>
 
-       <p className="text-xl text-muted-foreground mb-6">
-        <div className="flex items-center gap-2">
+       <div className="text-xl text-muted-foreground mb-6">
+        <div className="flex items-center justify-center gap-2 lg:justify-start">
               <GraduationCap className="w-4 h-4 text-foreground" />
-              <span className="text-foreground">MS in Computer Science</span>
-                           <span className="text-muted-foreground">·</span>
+              <span className="text-foreground">M.S. Computer Science</span>
+              <span className="text-muted-foreground">·</span>
               <span className="text-muted-foreground">Florida State University</span>
               </div>
-{/* 
-            <p className="text-xl text-muted-foreground mb-6">
-              AI/ML | GenAI | Python
-            </p> */}
-       </p>
+       </div>
 
             
             {/* Social Links */}
@@ -114,7 +110,7 @@ export function HomeSection() {
           {/* <div className="lg:col-span-2 bg-card border border-border rounded-lg p-6 hover:border-primary/50 transition-colors"> */}
             {/* <h2 className="text-xl font-semibold text-foreground mb-4">About Me</h2> */}
             <p className="text-muted-foreground text-xl leading-relaxed pt-8">
-          Software Engineer specializing in AI and scalable systems, building production-grade solutions using machine learning and generative AI. Experienced in developing LLM-powered applications, RAG pipelines, and cloud-based systems to solve real-world problems. Passionate about creating reliable, high-performance software at the intersection of engineering and AI.
+          AI/ML Engineer focused on building production systems across Agentic AI, LLMs, NLP, RAG, Computer Vision, multimodal AI, and ML infrastructure. I take systems from prototypes through evaluation, enterprise integration, deployment, monitoring, and production-scale operation.
             </p>
             {/* <p className="text-muted-foreground leading-relaxed">
               My journey in tech has taken me from building high-throughput data pipelines to architecting LLM-powered 
@@ -126,16 +122,16 @@ export function HomeSection() {
           {/* Quick Stats */}
           <div className="flex flex-col gap-4">
             <div className="bg-card border border-border rounded-lg p-5 hover:border-primary/50 transition-colors text-center">
-              <p className="text-3xl font-bold text-primary mb-1">99%</p>
-              <p className="text-muted-foreground text-sm">Uptime Achieved</p>
+              <p className="text-3xl font-bold text-primary mb-1">143 ms</p>
+              <p className="text-muted-foreground text-sm">Production Inference Budget</p>
             </div>
             <div className="bg-card border border-border rounded-lg p-5 hover:border-primary/50 transition-colors text-center">
-              <p className="text-3xl font-bold text-primary mb-1">5M+</p>
-              <p className="text-muted-foreground text-sm">Events Processed Daily</p>
+              <p className="text-3xl font-bold text-primary mb-1">50K+</p>
+              <p className="text-muted-foreground text-sm">Stores & Planograms</p>
             </div>
             <div className="bg-card border border-border rounded-lg p-5 hover:border-primary/50 transition-colors text-center">
-              <p className="text-3xl font-bold text-primary mb-1">$50M+</p>
-              <p className="text-muted-foreground text-sm">Business Impact</p>
+              <p className="text-3xl font-bold text-primary mb-1">4</p>
+              <p className="text-muted-foreground text-sm">Model Production Stack</p>
             </div>
           </div>
         </div>

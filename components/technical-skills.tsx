@@ -6,44 +6,44 @@ import { Button } from "@/components/ui/button"
 
 const skillCategories = [
   {
-    title: "Programming & Development",
-    skills: ["Python", "SQL", "Java", "C++", "Scala", "R", "MATLAB", "JavaScript", "TypeScript", "Bash", "Git", "Unit Testing", "Code Reviews", "CI/CD"],
+    title: "Programming & APIs",
+    skills: ["Python", "Go", "C++", "Java", "SQL", "Bash", "FastAPI", "REST APIs", "Async Processing", "Git", "CI/CD"],
   },
   {
-    title: "ML Frameworks & GenAI",
-    skills: ["PyTorch", "TensorFlow", "Scikit-learn", "Hugging Face", "Generative Models", "LLMs", "RAG Pipelines", "Vision Transformers", "CLIP", "Model Optimization", "Quantization", "GPU Acceleration", "CUDA"],
+    title: "Agentic AI & Generative Intelligence",
+    skills: ["LLMs", "OpenAI", "LangChain", "LangGraph", "MCP", "Tool Calling", "RAG", "Embeddings", "Vector Search", "Human-in-the-Loop"],
   },
   {
-    title: "ML Infrastructure & Lifecycle",
-    skills: ["End-to-End ML Pipelines", "Model Training", "Production Deployment", "Inference Optimization", "MLflow", "Model Registry", "Feature Pipelines", "Experiment Tracking", "A/B Testing", "Model Serving"],
+    title: "Machine Learning & Deep Learning",
+    skills: ["PyTorch", "TensorFlow", "Scikit-learn", "XGBoost", "Fine-Tuning", "Classification", "Retrieval", "Ranking", "Model Evaluation", "Inference Optimization"],
   },
   {
-    title: "NLP & Language Technologies",
-    skills: ["Neural Machine Translation", "Transformer Architectures", "NLP Pipelines", "ASR", "JAX", "Model Fine-Tuning", "Tokenization", "Sequence-to-Sequence", "Speech-to-Text", "Text-to-Speech"],
+    title: "Computer Vision & Multimodal AI",
+    skills: ["VLMs", "Object Detection", "Visual Retrieval", "Image Embeddings", "LightGlue", "SuperPoint", "SigLIP", "DINOv2", "Semantic Similarity"],
   },
   {
-    title: "Distributed & Scalable Systems",
-    skills: ["Distributed Computing", "Multi-GPU Training", "Large-Scale Parallel Processing", "Fault-Tolerant Orchestration", "High-Throughput Pipelines", "Performance Optimization"],
+    title: "Cloud & Data Platforms",
+    skills: ["GCP", "AWS", "Azure", "Databricks", "BigQuery", "Snowflake", "Apache Beam", "Dataflow", "Spark", "PySpark", "Kafka"],
   },
   {
-    title: "Big Data Technologies",
-    skills: ["Apache Spark", "PySpark", "MapReduce", "Hadoop", "AWS EMR", "Databricks", "Delta Lake", "Large-Scale Training", "High-Throughput Data Pipelines"],
+    title: "Databases & Retrieval",
+    skills: ["PostgreSQL", "MongoDB", "Redis", "Elasticsearch", "FAISS", "ChromaDB", "Vector Databases", "Semantic Retrieval"],
   },
   {
-    title: "Cloud Platforms",
-    skills: ["AWS (SageMaker, Lambda, EMR, S3, EC2)", "GCP (Vertex AI, BigQuery, Document AI)", "Azure (Azure AI, ADLS, ADF)", "Docker", "Kubernetes", "Terraform"],
+    title: "ML Infrastructure",
+    skills: ["Docker", "Kubernetes", "MLflow", "Model Serving", "CI/CD", "Distributed Systems", "Profiling", "Benchmarking"],
   },
   {
-    title: "Software Engineering",
-    skills: ["CI/CD", "Unit Testing", "Code Reviews", "PEP 8", "Linting", "Modular Code", "Debugging", "System Issue Resolution", "Observability", "Monitoring", "Technical Documentation"],
+    title: "Observability",
+    skills: ["Prometheus", "Grafana", "OpenTelemetry", "Datadog", "Tracing", "Metrics", "Structured Logging", "Alerting"],
   },
   {
-    title: "Statistical & Analytical",
-    skills: ["Statistical Modeling", "Predictive Analytics", "Experimental Design", "Causal Inference", "Time Series Analysis", "Econometrics", "Optimization Techniques", "Deep Learning", "Data Mining"],
+    title: "Evaluation & Reliability",
+    skills: ["Regression Testing", "Failure Analysis", "Precision", "Recall", "F1", "Latency Benchmarking", "Throughput Analysis", "Automated Evaluation", "Reliability"],
   },
   {
-    title: "Data Engineering",
-    skills: ["ETL/ELT Pipelines", "Apache Airflow", "Snowflake", "BigQuery", "SQL/NoSQL Databases", "Data Modeling", "Stream Processing"],
+    title: "Production Data",
+    skills: ["ETL/ELT Pipelines", "Apache Airflow", "Kafka", "Stream Processing", "Data Validation", "Reference-Data Sync", "Data Modeling"],
   },
   {
     title: "APIs & Backend",
