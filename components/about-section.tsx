@@ -44,12 +44,10 @@ export function AboutSection() {
               <div>
                 <p className="text-muted-foreground text-lg font-medium">M.S. Computer Science</p>
                 <p className="text-muted-foreground text-sm">Florida State University, Tallahassee</p>
-                <p className="text-muted-foreground text-sm">Aug 2022 - May 2024</p>
               </div>
               <div>
                 <p className="text-muted-foreground text-lg font-medium">B.Tech Computer Science (AI/ML)</p>
                 <p className="text-muted-foreground text-sm">SRM University, AP, India</p>
-                <p className="text-muted-foreground text-sm">Jul 2018 - May 2022</p>
               </div>
             </div>
           </div>
