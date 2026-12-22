@@ -67,7 +67,7 @@ const experience = [
     title: "Data Scientist",
     company: "Focus Softnet",
     location: "",
-    period: "Jan 2021 – Apr 2021",
+    period: "Jan 2020 – Apr 2021",
     image: "/PortfolioWebsite/data-analytics-dashboard-dark.jpg",
     sections: [
       { title: "Data Science & ML", items: ["Built machine-learning and data-processing workflows using Python, Pandas, NumPy, Scikit-learn, and SQL.", "Worked on preprocessing, feature engineering, classification, statistical analysis, and model evaluation."] },
